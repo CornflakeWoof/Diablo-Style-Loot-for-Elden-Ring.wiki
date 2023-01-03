@@ -26,4 +26,6 @@ _Quick side note - if you want to exclude an Itemlot Set JSON from being loaded 
 * **dropchancevaluemultiplier** - This allows us to increase or decrease the chances of DSL loot dropping at all for this itemlot set, capped at a chance value of 1, or 0.1%. Useful if you'd like to restrict early enemies dropping loot too often, for example.
 
    Be careful of setting the multiplier too high - as the first drop chance is calculated by subtracting the other drop chances from 1000 (this represents the chance of either nothing dropping or getting the first item in guaranteed drops) you can end up with a negative first chance value - I haven't tested what happens if you import this but I can't imagine ER taking it well!
+* **minweaponrarity/maxweaponrarity** - Allows you to set the minimum and maximum weapon rarity, with -1 representing no preference. At the moment the top rarity is 7 - Godslaying, and the lowest is 0 - Common. The number of effects armor can have is not affected by this.
+* **outputparam** - Determines which of the two ItemLotParam - make sure it's set to either "ItemLotParam_enemy" for enemy drops or "ItemLotParam_map" for map drops!
 
