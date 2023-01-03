@@ -27,5 +27,5 @@ _Quick side note - if you want to exclude an Itemlot Set JSON from being loaded 
 
    Be careful of setting the multiplier too high - as the first drop chance is calculated by subtracting the other drop chances from 1000 (this represents the chance of either nothing dropping or getting the first item in guaranteed drops) you can end up with a negative first chance value - I haven't tested what happens if you import this but I can't imagine ER taking it well!
 * **minweaponrarity/maxweaponrarity** - Allows you to set the minimum and maximum weapon rarity, with -1 representing no preference. At the moment the top rarity is 7 - Godslaying, and the lowest is 0 - Common. The number of effects armor can have is not affected by this.
-* **outputparam** - Determines which of the two ItemLotParam - make sure it's set to either "ItemLotParam_enemy" for enemy drops or "ItemLotParam_map" for map drops!
+* **outputparam** - Determines which of the two ItemLotParam types this itemlot will be exported for - make sure it's set to either "ItemLotParam_enemy" for enemy drops or "ItemLotParam_map" for map drops!
 
